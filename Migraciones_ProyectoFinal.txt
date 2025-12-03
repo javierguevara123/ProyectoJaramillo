@@ -1,0 +1,7 @@
+Add-Migration InitialCreate -Project SalesInvoice.Infrastructure -StartupProject SalesInvoice.API
+Update-Database -Project SalesInvoice.Infrastructure -StartupProject SalesInvoice.API
+
+Drop-Database -Project SalesInvoice.Infraestructure -StartupProject SalesInvoice.API
+
+Add-Migration InitialWithIdentity -Project SalesInvoice.Infrastructure -StartupProject SalesInvoice.API
+Update-Database -Project SalesInvoice.Infrastructure -StartupProject SalesInvoice.API

@@ -1,0 +1,119 @@
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.IOC.deps.json
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.IOC.dll
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.IOC.pdb
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Application.dll
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Domain.dll
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Infrastructure.dll
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Application.pdb
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Infrastructure.pdb
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Domain.pdb
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.csproj.AssemblyReference.cache
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.AssemblyInfoInputs.cache
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.AssemblyInfo.cs
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.csproj.CoreCompileInputs.cache
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.sourcelink.json
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInv.EAD7D7F9.Up2Date
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.dll
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\refint\SalesInvoice.IOC.dll
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.pdb
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\ref\SalesInvoice.IOC.dll
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.IOC.deps.json
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.IOC.dll
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.IOC.pdb
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Application.dll
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Domain.dll
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Infrastructure.dll
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Application.pdb
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Infrastructure.pdb
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Domain.pdb
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.csproj.AssemblyReference.cache
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.AssemblyInfoInputs.cache
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.AssemblyInfo.cs
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.csproj.CoreCompileInputs.cache
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.sourcelink.json
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInv.EAD7D7F9.Up2Date
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.dll
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\refint\SalesInvoice.IOC.dll
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.pdb
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\ref\SalesInvoice.IOC.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.IOC.deps.json
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.IOC.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.IOC.pdb
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Application.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Domain.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Infrastructure.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Application.pdb
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Infrastructure.pdb
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Domain.pdb
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.csproj.AssemblyReference.cache
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.AssemblyInfoInputs.cache
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.AssemblyInfo.cs
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.csproj.CoreCompileInputs.cache
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.sourcelink.json
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInv.EAD7D7F9.Up2Date
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\refint\SalesInvoice.IOC.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.pdb
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\ref\SalesInvoice.IOC.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.IOC.deps.json
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.IOC.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.IOC.pdb
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Application.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Domain.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Infrastructure.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Application.pdb
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Infrastructure.pdb
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Domain.pdb
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.csproj.AssemblyReference.cache
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.AssemblyInfoInputs.cache
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.AssemblyInfo.cs
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.csproj.CoreCompileInputs.cache
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.sourcelink.json
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInv.EAD7D7F9.Up2Date
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\refint\SalesInvoice.IOC.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.pdb
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\ref\SalesInvoice.IOC.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.IOC.deps.json
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.IOC.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.IOC.pdb
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Application.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Domain.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Infrastructure.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Application.pdb
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Infrastructure.pdb
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Domain.pdb
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.csproj.AssemblyReference.cache
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.GeneratedMSBuildEditorConfig.editorconfig
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.AssemblyInfoInputs.cache
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.AssemblyInfo.cs
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.csproj.CoreCompileInputs.cache
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.sourcelink.json
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInv.EAD7D7F9.Up2Date
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\refint\SalesInvoice.IOC.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.pdb
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\ref\SalesInvoice.IOC.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.IOC.deps.json
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.IOC.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.IOC.pdb
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Application.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Domain.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Infrastructure.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Application.pdb
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Infrastructure.pdb
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\bin\Debug\net8.0\SalesInvoice.Domain.pdb
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.csproj.AssemblyReference.cache
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.GeneratedMSBuildEditorConfig.editorconfig
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.AssemblyInfoInputs.cache
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.AssemblyInfo.cs
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.csproj.CoreCompileInputs.cache
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInv.EAD7D7F9.Up2Date
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\refint\SalesInvoice.IOC.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\SalesInvoice.IOC.pdb
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.IOC\obj\Debug\net8.0\ref\SalesInvoice.IOC.dll

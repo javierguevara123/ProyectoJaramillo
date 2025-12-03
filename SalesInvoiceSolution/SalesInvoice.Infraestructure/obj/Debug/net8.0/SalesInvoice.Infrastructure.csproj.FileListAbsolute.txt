@@ -1,0 +1,107 @@
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.deps.json
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.runtimeconfig.json
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.dll
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.pdb
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Domain.dll
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Domain.pdb
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.AssemblyInfo.cs
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.sourcelink.json
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInv.F0B136E9.Up2Date
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.dll
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\refint\SalesInvoice.Infrastructure.dll
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.pdb
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.genruntimeconfig.cache
+C:\Users\BAR KARAOKE\Desktop\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\ref\SalesInvoice.Infrastructure.dll
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.deps.json
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.runtimeconfig.json
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.dll
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.pdb
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Domain.dll
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Domain.pdb
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.AssemblyInfo.cs
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.sourcelink.json
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInv.F0B136E9.Up2Date
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.dll
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\refint\SalesInvoice.Infrastructure.dll
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.pdb
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.genruntimeconfig.cache
+C:\Users\sebas\Desktop\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\ref\SalesInvoice.Infrastructure.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.deps.json
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.runtimeconfig.json
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.pdb
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Domain.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Domain.pdb
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.AssemblyInfo.cs
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.sourcelink.json
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInv.F0B136E9.Up2Date
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\refint\SalesInvoice.Infrastructure.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.pdb
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.genruntimeconfig.cache
+C:\Users\BAR KARAOKE\Downloads\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\ref\SalesInvoice.Infrastructure.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.deps.json
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.runtimeconfig.json
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.pdb
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Domain.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Domain.pdb
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.AssemblyInfo.cs
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.sourcelink.json
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInv.F0B136E9.Up2Date
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\refint\SalesInvoice.Infrastructure.dll
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.pdb
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.genruntimeconfig.cache
+C:\Users\BAR KARAOKE\Downloads\PROYECTO_1\PROYECTO\PROYECTO\ProyectoFinal_TDW\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\ref\SalesInvoice.Infrastructure.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.deps.json
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.runtimeconfig.json
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.pdb
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Domain.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Domain.pdb
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.csproj.AssemblyReference.cache
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.AssemblyInfoInputs.cache
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.AssemblyInfo.cs
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.csproj.CoreCompileInputs.cache
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.sourcelink.json
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInv.F0B136E9.Up2Date
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\refint\SalesInvoice.Infrastructure.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.pdb
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.genruntimeconfig.cache
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\ref\SalesInvoice.Infrastructure.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.deps.json
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.runtimeconfig.json
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Infrastructure.pdb
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Domain.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\bin\Debug\net8.0\SalesInvoice.Domain.pdb
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.csproj.AssemblyReference.cache
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.AssemblyInfoInputs.cache
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.AssemblyInfo.cs
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.csproj.CoreCompileInputs.cache
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInv.F0B136E9.Up2Date
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\refint\SalesInvoice.Infrastructure.dll
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.pdb
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\SalesInvoice.Infrastructure.genruntimeconfig.cache
+D:\PROYECTOS_ESCRITORIO\ProyectoMoviles\Jaramillo-Proyecto\ProyectoFinal-SalesInvoice\SalesInvoiceSolution\SalesInvoice.Infraestructure\obj\Debug\net8.0\ref\SalesInvoice.Infrastructure.dll

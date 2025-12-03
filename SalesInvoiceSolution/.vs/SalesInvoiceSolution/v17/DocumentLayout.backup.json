@@ -1,0 +1,1184 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\products\\commands\\updateproductcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\products\\commands\\updateproductcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\products\\commands\\registerproductcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\products\\commands\\registerproductcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8527E6-A9A7-463E-BFEF-E0DBDC224885}|SalesInvoice.Infraestructure\\SalesInvoice.Infrastructure.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.infraestructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8527E6-A9A7-463E-BFEF-E0DBDC224885}|SalesInvoice.Infraestructure\\SalesInvoice.Infrastructure.csproj|solutionrelative:salesinvoice.infraestructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06129BE9-E0E2-42DA-8420-CC7615866A69}|SalesInvoice.Domain\\SalesInvoice.Domain.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.domain\\interfaces\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06129BE9-E0E2-42DA-8420-CC7615866A69}|SalesInvoice.Domain\\SalesInvoice.Domain.csproj|solutionrelative:salesinvoice.domain\\interfaces\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\products\\commands\\registerproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\products\\commands\\registerproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FAE7AA1-6BFE-4CB2-A3B7-22AEDC3C0865}|SalesInvoice.API\\SalesInvoice.API.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FAE7AA1-6BFE-4CB2-A3B7-22AEDC3C0865}|SalesInvoice.API\\SalesInvoice.API.csproj|solutionrelative:salesinvoice.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FAE7AA1-6BFE-4CB2-A3B7-22AEDC3C0865}|SalesInvoice.API\\SalesInvoice.API.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.api\\controllers\\errorlogscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FAE7AA1-6BFE-4CB2-A3B7-22AEDC3C0865}|SalesInvoice.API\\SalesInvoice.API.csproj|solutionrelative:salesinvoice.api\\controllers\\errorlogscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\customers\\commands\\updatecustomercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\customers\\commands\\updatecustomercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\customers\\commands\\registercustomercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\customers\\commands\\registercustomercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\validators\\customers\\updatecustomercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\validators\\customers\\updatecustomercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\validators\\customers\\registercustomercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\validators\\customers\\registercustomercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\customers\\commands\\registercustomercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\customers\\commands\\registercustomercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8527E6-A9A7-463E-BFEF-E0DBDC224885}|SalesInvoice.Infraestructure\\SalesInvoice.Infrastructure.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.infraestructure\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8527E6-A9A7-463E-BFEF-E0DBDC224885}|SalesInvoice.Infraestructure\\SalesInvoice.Infrastructure.csproj|solutionrelative:salesinvoice.infraestructure\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06129BE9-E0E2-42DA-8420-CC7615866A69}|SalesInvoice.Domain\\SalesInvoice.Domain.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.domain\\interfaces\\repositories\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06129BE9-E0E2-42DA-8420-CC7615866A69}|SalesInvoice.Domain\\SalesInvoice.Domain.csproj|solutionrelative:salesinvoice.domain\\interfaces\\repositories\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FAE7AA1-6BFE-4CB2-A3B7-22AEDC3C0865}|SalesInvoice.API\\SalesInvoice.API.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FAE7AA1-6BFE-4CB2-A3B7-22AEDC3C0865}|SalesInvoice.API\\SalesInvoice.API.csproj|solutionrelative:salesinvoice.api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\customers\\commands\\updatecustomercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\customers\\commands\\updatecustomercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\dtos\\auth\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\dtos\\auth\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FAE7AA1-6BFE-4CB2-A3B7-22AEDC3C0865}|SalesInvoice.API\\SalesInvoice.API.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FAE7AA1-6BFE-4CB2-A3B7-22AEDC3C0865}|SalesInvoice.API\\SalesInvoice.API.csproj|solutionrelative:salesinvoice.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FAE7AA1-6BFE-4CB2-A3B7-22AEDC3C0865}|SalesInvoice.API\\SalesInvoice.API.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FAE7AA1-6BFE-4CB2-A3B7-22AEDC3C0865}|SalesInvoice.API\\SalesInvoice.API.csproj|solutionrelative:salesinvoice.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E22CC11D-6C57-4C1A-A697-7698464BF470}|SalesInvoice.IOC\\SalesInvoice.IOC.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.ioc\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E22CC11D-6C57-4C1A-A697-7698464BF470}|SalesInvoice.IOC\\SalesInvoice.IOC.csproj|solutionrelative:salesinvoice.ioc\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FAE7AA1-6BFE-4CB2-A3B7-22AEDC3C0865}|SalesInvoice.API\\SalesInvoice.API.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FAE7AA1-6BFE-4CB2-A3B7-22AEDC3C0865}|SalesInvoice.API\\SalesInvoice.API.csproj|solutionrelative:salesinvoice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FAE7AA1-6BFE-4CB2-A3B7-22AEDC3C0865}|SalesInvoice.API\\SalesInvoice.API.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.api\\filters\\validationexceptionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FAE7AA1-6BFE-4CB2-A3B7-22AEDC3C0865}|SalesInvoice.API\\SalesInvoice.API.csproj|solutionrelative:salesinvoice.api\\filters\\validationexceptionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06129BE9-E0E2-42DA-8420-CC7615866A69}|SalesInvoice.Domain\\SalesInvoice.Domain.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.domain\\entities\\errorlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06129BE9-E0E2-42DA-8420-CC7615866A69}|SalesInvoice.Domain\\SalesInvoice.Domain.csproj|solutionrelative:salesinvoice.domain\\entities\\errorlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\dtos\\errorlogs\\errorlogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\dtos\\errorlogs\\errorlogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\errorlogs\\queries\\errorlogsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\errorlogs\\queries\\errorlogsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\errorlogs\\queries\\errorlogsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\errorlogs\\queries\\errorlogsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8527E6-A9A7-463E-BFEF-E0DBDC224885}|SalesInvoice.Infraestructure\\SalesInvoice.Infrastructure.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.infraestructure\\repositories\\errorlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8527E6-A9A7-463E-BFEF-E0DBDC224885}|SalesInvoice.Infraestructure\\SalesInvoice.Infrastructure.csproj|solutionrelative:salesinvoice.infraestructure\\repositories\\errorlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\dtos\\auth\\updateprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\dtos\\auth\\updateprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FAE7AA1-6BFE-4CB2-A3B7-22AEDC3C0865}|SalesInvoice.API\\SalesInvoice.API.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.api\\controllers\\salesordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FAE7AA1-6BFE-4CB2-A3B7-22AEDC3C0865}|SalesInvoice.API\\SalesInvoice.API.csproj|solutionrelative:salesinvoice.api\\controllers\\salesordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\salesorders\\queries\\getallsalesordersqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\salesorders\\queries\\getallsalesordersqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\salesorders\\queries\\getallsalesordersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\salesorders\\queries\\getallsalesordersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8527E6-A9A7-463E-BFEF-E0DBDC224885}|SalesInvoice.Infraestructure\\SalesInvoice.Infrastructure.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.infraestructure\\repositories\\salesorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8527E6-A9A7-463E-BFEF-E0DBDC224885}|SalesInvoice.Infraestructure\\SalesInvoice.Infrastructure.csproj|solutionrelative:salesinvoice.infraestructure\\repositories\\salesorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06129BE9-E0E2-42DA-8420-CC7615866A69}|SalesInvoice.Domain\\SalesInvoice.Domain.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.domain\\interfaces\\repositories\\isalesorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06129BE9-E0E2-42DA-8420-CC7615866A69}|SalesInvoice.Domain\\SalesInvoice.Domain.csproj|solutionrelative:salesinvoice.domain\\interfaces\\repositories\\isalesorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8527E6-A9A7-463E-BFEF-E0DBDC224885}|SalesInvoice.Infraestructure\\SalesInvoice.Infrastructure.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.infraestructure\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8527E6-A9A7-463E-BFEF-E0DBDC224885}|SalesInvoice.Infraestructure\\SalesInvoice.Infrastructure.csproj|solutionrelative:salesinvoice.infraestructure\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\salesorders\\queries\\getlastsalesordernumberquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\salesorders\\queries\\getlastsalesordernumberquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\salesorders\\commands\\registersalesordercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\salesorders\\commands\\registersalesordercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06129BE9-E0E2-42DA-8420-CC7615866A69}|SalesInvoice.Domain\\SalesInvoice.Domain.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.domain\\interfaces\\repositories\\isalesorderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06129BE9-E0E2-42DA-8420-CC7615866A69}|SalesInvoice.Domain\\SalesInvoice.Domain.csproj|solutionrelative:salesinvoice.domain\\interfaces\\repositories\\isalesorderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06129BE9-E0E2-42DA-8420-CC7615866A69}|SalesInvoice.Domain\\SalesInvoice.Domain.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.domain\\interfaces\\common\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06129BE9-E0E2-42DA-8420-CC7615866A69}|SalesInvoice.Domain\\SalesInvoice.Domain.csproj|solutionrelative:salesinvoice.domain\\interfaces\\common\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06129BE9-E0E2-42DA-8420-CC7615866A69}|SalesInvoice.Domain\\SalesInvoice.Domain.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.domain\\entities\\salesorderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06129BE9-E0E2-42DA-8420-CC7615866A69}|SalesInvoice.Domain\\SalesInvoice.Domain.csproj|solutionrelative:salesinvoice.domain\\entities\\salesorderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06129BE9-E0E2-42DA-8420-CC7615866A69}|SalesInvoice.Domain\\SalesInvoice.Domain.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.domain\\entities\\salesorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06129BE9-E0E2-42DA-8420-CC7615866A69}|SalesInvoice.Domain\\SalesInvoice.Domain.csproj|solutionrelative:salesinvoice.domain\\entities\\salesorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\dtos\\salesorders\\salesordersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\dtos\\salesorders\\salesordersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\dtos\\salesorders\\createsalesorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\dtos\\salesorders\\createsalesorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\salesorders\\queries\\getsalesorderbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\salesorders\\queries\\getsalesorderbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\salesorders\\queries\\getsalesorderbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\salesorders\\queries\\getsalesorderbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\salesorders\\commands\\registersalesordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\salesorders\\commands\\registersalesordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8527E6-A9A7-463E-BFEF-E0DBDC224885}|SalesInvoice.Infraestructure\\SalesInvoice.Infrastructure.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.infraestructure\\datacontexts\\salesinvoicedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8527E6-A9A7-463E-BFEF-E0DBDC224885}|SalesInvoice.Infraestructure\\SalesInvoice.Infrastructure.csproj|solutionrelative:salesinvoice.infraestructure\\datacontexts\\salesinvoicedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\dtos\\salesorders\\readsalesorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\dtos\\salesorders\\readsalesorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\dtos\\salesorders\\lastorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\dtos\\salesorders\\lastorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\dtos\\salesorders\\enviarfacturaemaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\dtos\\salesorders\\enviarfacturaemaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\products\\queries\\getallproductsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\products\\queries\\getallproductsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\products\\queries\\getallproductsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\products\\queries\\getallproductsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\customers\\queries\\getallcustomersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\customers\\queries\\getallcustomersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\customers\\queries\\getallcustomersqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\customers\\queries\\getallcustomersqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\dtos\\paginationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\dtos\\paginationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\common\\pagedresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\common\\pagedresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06129BE9-E0E2-42DA-8420-CC7615866A69}|SalesInvoice.Domain\\SalesInvoice.Domain.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06129BE9-E0E2-42DA-8420-CC7615866A69}|SalesInvoice.Domain\\SalesInvoice.Domain.csproj|solutionrelative:salesinvoice.domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\dtos\\customers\\readcustomerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\dtos\\customers\\readcustomerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\helpers\\cedulahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\helpers\\cedulahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\validators\\auth\\registerwithroledtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\validators\\auth\\registerwithroledtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\validators\\auth\\logindtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\validators\\auth\\logindtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\validators\\auth\\registerdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\validators\\auth\\registerdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\dtos\\auth\\registerwithroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\dtos\\auth\\registerwithroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\dtos\\auth\\assignroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\dtos\\auth\\assignroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\behaviors\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\behaviors\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8527E6-A9A7-463E-BFEF-E0DBDC224885}|SalesInvoice.Infraestructure\\SalesInvoice.Infrastructure.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.infraestructure\\exceptions\\duplicateproductexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8527E6-A9A7-463E-BFEF-E0DBDC224885}|SalesInvoice.Infraestructure\\SalesInvoice.Infrastructure.csproj|solutionrelative:salesinvoice.infraestructure\\exceptions\\duplicateproductexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|d:\\proyectos_escritorio\\proyectomoviles\\jaramillo-proyecto\\proyectofinal-salesinvoice\\salesinvoicesolution\\salesinvoice.application\\usecases\\salesorders\\queries\\getdateserverquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1F0258-A872-4FFB-AD5C-7E9FD4ED18A7}|SalesInvoice.Application\\SalesInvoice.Application.csproj|solutionrelative:salesinvoice.application\\usecases\\salesorders\\queries\\getdateserverquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 348,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegisterProductCommandHandler.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Products\\Commands\\RegisterProductCommandHandler.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\Products\\Commands\\RegisterProductCommandHandler.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Products\\Commands\\RegisterProductCommandHandler.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\Products\\Commands\\RegisterProductCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T05:13:18.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UpdateProductCommandHandler.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Products\\Commands\\UpdateProductCommandHandler.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\Products\\Commands\\UpdateProductCommandHandler.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Products\\Commands\\UpdateProductCommandHandler.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\Products\\Commands\\UpdateProductCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T05:15:00.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Domain\\Interfaces\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Domain\\Interfaces\\Repositories\\IProductRepository.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Domain\\Interfaces\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "SalesInvoice.Domain\\Interfaces\\Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T05:15:09.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Infraestructure\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Infraestructure\\Repositories\\ProductRepository.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Infraestructure\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "SalesInvoice.Infraestructure\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAADwv3QAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T04:23:36.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegisterProductCommand.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Products\\Commands\\RegisterProductCommand.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\Products\\Commands\\RegisterProductCommand.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Products\\Commands\\RegisterProductCommand.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\Products\\Commands\\RegisterProductCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:59:07.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.API\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.API\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.API\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "SalesInvoice.API\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T05:14:06.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ErrorLogsController.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.API\\Controllers\\ErrorLogsController.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.API\\Controllers\\ErrorLogsController.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.API\\Controllers\\ErrorLogsController.cs",
+              "RelativeToolTip": "SalesInvoice.API\\Controllers\\ErrorLogsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T17:50:13.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\Services\\AuthService.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAPsAAAAAAAAAAAAIwBMBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T04:38:09.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UpdateCustomerCommandHandler.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Customers\\Commands\\UpdateCustomerCommandHandler.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\Customers\\Commands\\UpdateCustomerCommandHandler.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Customers\\Commands\\UpdateCustomerCommandHandler.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\Customers\\Commands\\UpdateCustomerCommandHandler.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAIwE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T04:31:07.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UpdateCustomerCommandValidator.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\Validators\\Customers\\UpdateCustomerCommandValidator.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\Validators\\Customers\\UpdateCustomerCommandValidator.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\Validators\\Customers\\UpdateCustomerCommandValidator.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\Validators\\Customers\\UpdateCustomerCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:39:33.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegisterCustomerCommandValidator.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\Validators\\Customers\\RegisterCustomerCommandValidator.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\Validators\\Customers\\RegisterCustomerCommandValidator.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\Validators\\Customers\\RegisterCustomerCommandValidator.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\Validators\\Customers\\RegisterCustomerCommandValidator.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:29:08.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterCustomerCommandHandler.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Customers\\Commands\\RegisterCustomerCommandHandler.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\Customers\\Commands\\RegisterCustomerCommandHandler.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Customers\\Commands\\RegisterCustomerCommandHandler.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\Customers\\Commands\\RegisterCustomerCommandHandler.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAowEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T04:20:07.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegisterCustomerCommand.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Customers\\Commands\\RegisterCustomerCommand.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\Customers\\Commands\\RegisterCustomerCommand.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Customers\\Commands\\RegisterCustomerCommand.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\Customers\\Commands\\RegisterCustomerCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T04:20:02.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Infraestructure\\Repositories\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Infraestructure\\Repositories\\CustomerRepository.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Infraestructure\\Repositories\\CustomerRepository.cs",
+              "RelativeToolTip": "SalesInvoice.Infraestructure\\Repositories\\CustomerRepository.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAAAGoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T04:21:24.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Domain\\Interfaces\\Repositories\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Domain\\Interfaces\\Repositories\\ICustomerRepository.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Domain\\Interfaces\\Repositories\\ICustomerRepository.cs",
+              "RelativeToolTip": "SalesInvoice.Domain\\Interfaces\\Repositories\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T04:23:26.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.API\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.API\\Controllers\\CustomerController.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.API\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "SalesInvoice.API\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAwwGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T04:21:39.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UpdateCustomerCommand.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Customers\\Commands\\UpdateCustomerCommand.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\Customers\\Commands\\UpdateCustomerCommand.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Customers\\Commands\\UpdateCustomerCommand.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\Customers\\Commands\\UpdateCustomerCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:40:51.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UpdateUserDto.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\Auth\\UpdateUserDto.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\DTOs\\Auth\\UpdateUserDto.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\Auth\\UpdateUserDto.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\DTOs\\Auth\\UpdateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T15:24:33.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.API\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "SalesInvoice.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAANsAAAAAAAAAAAAAAO4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T17:39:40.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.API\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "SalesInvoice.API\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:49:00.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DependencyContainer.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.IOC\\DependencyContainer.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.IOC\\DependencyContainer.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.IOC\\DependencyContainer.cs",
+              "RelativeToolTip": "SalesInvoice.IOC\\DependencyContainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:18:39.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "SalesOrderRepository.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Infraestructure\\Repositories\\SalesOrderRepository.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Infraestructure\\Repositories\\SalesOrderRepository.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Infraestructure\\Repositories\\SalesOrderRepository.cs",
+              "RelativeToolTip": "SalesInvoice.Infraestructure\\Repositories\\SalesOrderRepository.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAADwv6EAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T06:13:51.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ErrorLog.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Domain\\Entities\\ErrorLog.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Domain\\Entities\\ErrorLog.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Domain\\Entities\\ErrorLog.cs",
+              "RelativeToolTip": "SalesInvoice.Domain\\Entities\\ErrorLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T17:51:55.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ValidationExceptionFilter.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.API\\Filters\\ValidationExceptionFilter.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.API\\Filters\\ValidationExceptionFilter.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.API\\Filters\\ValidationExceptionFilter.cs",
+              "RelativeToolTip": "SalesInvoice.API\\Filters\\ValidationExceptionFilter.cs",
+              "ViewState": "AgIAAAIAAADANzMzMzP7vwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:48:59.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.API\\Program.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.API\\Program.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.API\\Program.cs",
+              "RelativeToolTip": "SalesInvoice.API\\Program.cs",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAgwLwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T21:49:14.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ErrorLogsQuery.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\ErrorLogs\\Queries\\ErrorLogsQuery.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\ErrorLogs\\Queries\\ErrorLogsQuery.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\ErrorLogs\\Queries\\ErrorLogsQuery.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\ErrorLogs\\Queries\\ErrorLogsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T17:51:02.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ErrorLogsQueryHandler.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\ErrorLogs\\Queries\\ErrorLogsQueryHandler.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\ErrorLogs\\Queries\\ErrorLogsQueryHandler.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\ErrorLogs\\Queries\\ErrorLogsQueryHandler.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\ErrorLogs\\Queries\\ErrorLogsQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T17:51:08.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ErrorLogDto.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\ErrorLogs\\ErrorLogDto.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\DTOs\\ErrorLogs\\ErrorLogDto.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\ErrorLogs\\ErrorLogDto.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\DTOs\\ErrorLogs\\ErrorLogDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T17:51:28.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SalesOrderController.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.API\\Controllers\\SalesOrderController.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.API\\Controllers\\SalesOrderController.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.API\\Controllers\\SalesOrderController.cs",
+              "RelativeToolTip": "SalesInvoice.API\\Controllers\\SalesOrderController.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAQwHQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T06:19:12.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ErrorLogRepository.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Infraestructure\\Repositories\\ErrorLogRepository.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Infraestructure\\Repositories\\ErrorLogRepository.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Infraestructure\\Repositories\\ErrorLogRepository.cs",
+              "RelativeToolTip": "SalesInvoice.Infraestructure\\Repositories\\ErrorLogRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T04:38:00.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UpdateProfileDto.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\Auth\\UpdateProfileDto.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\DTOs\\Auth\\UpdateProfileDto.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\Auth\\UpdateProfileDto.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\DTOs\\Auth\\UpdateProfileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T04:17:32.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ISalesOrderRepository.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Domain\\Interfaces\\Repositories\\ISalesOrderRepository.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Domain\\Interfaces\\Repositories\\ISalesOrderRepository.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Domain\\Interfaces\\Repositories\\ISalesOrderRepository.cs",
+              "RelativeToolTip": "SalesInvoice.Domain\\Interfaces\\Repositories\\ISalesOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T03:24:49.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "GetAllSalesOrdersQuery.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetAllSalesOrdersQuery.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetAllSalesOrdersQuery.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetAllSalesOrdersQuery.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetAllSalesOrdersQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T03:26:29.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "GetAllSalesOrdersQueryHandler.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetAllSalesOrdersQueryHandler.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetAllSalesOrdersQueryHandler.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetAllSalesOrdersQueryHandler.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetAllSalesOrdersQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T03:27:22.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "RegisterSalesOrderCommandHandler.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\SalesOrders\\Commands\\RegisterSalesOrderCommandHandler.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\SalesOrders\\Commands\\RegisterSalesOrderCommandHandler.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\SalesOrders\\Commands\\RegisterSalesOrderCommandHandler.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\SalesOrders\\Commands\\RegisterSalesOrderCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T07:14:26.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ISalesOrderDetail.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Domain\\Interfaces\\Repositories\\ISalesOrderDetail.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Domain\\Interfaces\\Repositories\\ISalesOrderDetail.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Domain\\Interfaces\\Repositories\\ISalesOrderDetail.cs",
+              "RelativeToolTip": "SalesInvoice.Domain\\Interfaces\\Repositories\\ISalesOrderDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T19:04:20.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DependencyContainer.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Infraestructure\\DependencyContainer.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Infraestructure\\DependencyContainer.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Infraestructure\\DependencyContainer.cs",
+              "RelativeToolTip": "SalesInvoice.Infraestructure\\DependencyContainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:40:01.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "GetLastSalesOrderNumberQuery.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetLastSalesOrderNumberQuery.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetLastSalesOrderNumberQuery.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetLastSalesOrderNumberQuery.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetLastSalesOrderNumberQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T06:14:25.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Domain\\Interfaces\\Common\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Domain\\Interfaces\\Common\\IUnitOfWork.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Domain\\Interfaces\\Common\\IUnitOfWork.cs",
+              "RelativeToolTip": "SalesInvoice.Domain\\Interfaces\\Common\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:55:15.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "SalesOrderDetail.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Domain\\Entities\\SalesOrderDetail.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Domain\\Entities\\SalesOrderDetail.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Domain\\Entities\\SalesOrderDetail.cs",
+              "RelativeToolTip": "SalesInvoice.Domain\\Entities\\SalesOrderDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:55:09.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SalesOrder.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Domain\\Entities\\SalesOrder.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Domain\\Entities\\SalesOrder.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Domain\\Entities\\SalesOrder.cs",
+              "RelativeToolTip": "SalesInvoice.Domain\\Entities\\SalesOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:39:55.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CreateSalesOrderDto.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\SalesOrders\\CreateSalesOrderDto.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\DTOs\\SalesOrders\\CreateSalesOrderDto.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\SalesOrders\\CreateSalesOrderDto.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\DTOs\\SalesOrders\\CreateSalesOrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:54:50.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "GetSalesOrderByIdQueryHandler.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetSalesOrderByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetSalesOrderByIdQueryHandler.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetSalesOrderByIdQueryHandler.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetSalesOrderByIdQueryHandler.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:54:40.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "GetSalesOrderByIdQuery.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetSalesOrderByIdQuery.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetSalesOrderByIdQuery.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetSalesOrderByIdQuery.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetSalesOrderByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:54:33.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "DependencyContainer.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DependencyContainer.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\DependencyContainer.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DependencyContainer.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\DependencyContainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:19:35.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "SalesOrdersDto.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\SalesOrders\\SalesOrdersDto.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\DTOs\\SalesOrders\\SalesOrdersDto.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\SalesOrders\\SalesOrdersDto.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\DTOs\\SalesOrders\\SalesOrdersDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:36:35.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "RegisterSalesOrderCommand.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\SalesOrders\\Commands\\RegisterSalesOrderCommand.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\SalesOrders\\Commands\\RegisterSalesOrderCommand.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\SalesOrders\\Commands\\RegisterSalesOrderCommand.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\SalesOrders\\Commands\\RegisterSalesOrderCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T07:14:24.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "SalesInvoiceDbContext.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Infraestructure\\DataContexts\\SalesInvoiceDbContext.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Infraestructure\\DataContexts\\SalesInvoiceDbContext.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Infraestructure\\DataContexts\\SalesInvoiceDbContext.cs",
+              "RelativeToolTip": "SalesInvoice.Infraestructure\\DataContexts\\SalesInvoiceDbContext.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAUwG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:52:31.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "EnviarFacturaEmailDto.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\SalesOrders\\EnviarFacturaEmailDto.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\DTOs\\SalesOrders\\EnviarFacturaEmailDto.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\SalesOrders\\EnviarFacturaEmailDto.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\DTOs\\SalesOrders\\EnviarFacturaEmailDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:36:27.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ReadSalesOrderDto.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\SalesOrders\\ReadSalesOrderDto.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\DTOs\\SalesOrders\\ReadSalesOrderDto.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\SalesOrders\\ReadSalesOrderDto.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\DTOs\\SalesOrders\\ReadSalesOrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:36:51.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "LastOrderDto.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\SalesOrders\\LastOrderDto.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\DTOs\\SalesOrders\\LastOrderDto.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\SalesOrders\\LastOrderDto.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\DTOs\\SalesOrders\\LastOrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:37:16.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "GetAllProductsQuery.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Products\\Queries\\GetAllProductsQuery.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\Products\\Queries\\GetAllProductsQuery.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Products\\Queries\\GetAllProductsQuery.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\Products\\Queries\\GetAllProductsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:28:57.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "GetAllProductsQueryHandler.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Products\\Queries\\GetAllProductsQueryHandler.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\Products\\Queries\\GetAllProductsQueryHandler.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Products\\Queries\\GetAllProductsQueryHandler.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\Products\\Queries\\GetAllProductsQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:29:02.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "GetAllCustomersQuery.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Customers\\Queries\\GetAllCustomersQuery.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\Customers\\Queries\\GetAllCustomersQuery.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Customers\\Queries\\GetAllCustomersQuery.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\Customers\\Queries\\GetAllCustomersQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:09:35.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "GetAllCustomersQueryHandler.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Customers\\Queries\\GetAllCustomersQueryHandler.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\Customers\\Queries\\GetAllCustomersQueryHandler.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\Customers\\Queries\\GetAllCustomersQueryHandler.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\Customers\\Queries\\GetAllCustomersQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:09:41.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "PaginationFilter.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\PaginationFilter.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\DTOs\\PaginationFilter.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\PaginationFilter.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\DTOs\\PaginationFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:14:15.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "PagedResponse.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\Common\\PagedResponse.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\Common\\PagedResponse.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\Common\\PagedResponse.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\Common\\PagedResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:13:20.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Domain\\Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Domain\\Entities\\Customer.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Domain\\Entities\\Customer.cs",
+              "RelativeToolTip": "SalesInvoice.Domain\\Entities\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:10:29.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ReadCustomerDto.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\Customers\\ReadCustomerDto.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\DTOs\\Customers\\ReadCustomerDto.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\Customers\\ReadCustomerDto.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\DTOs\\Customers\\ReadCustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:10:00.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Result.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\Common\\Result.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\Common\\Result.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\Common\\Result.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\Common\\Result.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:19:23.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "CedulaHelper.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\Helpers\\CedulaHelper.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\Helpers\\CedulaHelper.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\Helpers\\CedulaHelper.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\Helpers\\CedulaHelper.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAABkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:43:48.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "RegisterDtoValidator.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\Validators\\Auth\\RegisterDtoValidator.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\Validators\\Auth\\RegisterDtoValidator.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\Validators\\Auth\\RegisterDtoValidator.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\Validators\\Auth\\RegisterDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:28:18.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "LoginDtoValidator.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\Validators\\Auth\\LoginDtoValidator.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\Validators\\Auth\\LoginDtoValidator.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\Validators\\Auth\\LoginDtoValidator.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\Validators\\Auth\\LoginDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:28:16.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "RegisterWithRoleDtoValidator.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\Validators\\Auth\\RegisterWithRoleDtoValidator.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\Validators\\Auth\\RegisterWithRoleDtoValidator.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\Validators\\Auth\\RegisterWithRoleDtoValidator.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\Validators\\Auth\\RegisterWithRoleDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:28:45.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "RegisterWithRoleDto.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\Auth\\RegisterWithRoleDto.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\DTOs\\Auth\\RegisterWithRoleDto.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\Auth\\RegisterWithRoleDto.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\DTOs\\Auth\\RegisterWithRoleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:19:30.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:19:28.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\DTOs\\Auth\\LoginDto.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\DTOs\\Auth\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:19:27.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "AssignRoleDto.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\Auth\\AssignRoleDto.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\DTOs\\Auth\\AssignRoleDto.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\DTOs\\Auth\\AssignRoleDto.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\DTOs\\Auth\\AssignRoleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:19:25.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "ValidationBehavior.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\Behaviors\\ValidationBehavior.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\Behaviors\\ValidationBehavior.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\Behaviors\\ValidationBehavior.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\Behaviors\\ValidationBehavior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:19:16.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "DuplicateProductException.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Infraestructure\\Exceptions\\DuplicateProductException.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Infraestructure\\Exceptions\\DuplicateProductException.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Infraestructure\\Exceptions\\DuplicateProductException.cs",
+              "RelativeToolTip": "SalesInvoice.Infraestructure\\Exceptions\\DuplicateProductException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T05:17:40.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "GetDateServerQuery.cs",
+              "DocumentMoniker": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetDateServerQuery.cs",
+              "RelativeDocumentMoniker": "SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetDateServerQuery.cs",
+              "ToolTip": "D:\\PROYECTOS_ESCRITORIO\\ProyectoMoviles\\Jaramillo-Proyecto\\ProyectoFinal-SalesInvoice\\SalesInvoiceSolution\\SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetDateServerQuery.cs",
+              "RelativeToolTip": "SalesInvoice.Application\\UseCases\\SalesOrders\\Queries\\GetDateServerQuery.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAA4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T06:36:19.458Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
